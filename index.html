@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>أبو عرب | مكملات غذائية مدعومة بالعلم</title>
+<meta name="description" content="شركة أبو عرب الأردنية: L-Carnitine بجرعة 1000mg في 30 كيس سائل، وCollagen للمفاصل. توصيل سريع داخل الأردن، اطلب عبر واتساب." />
+<meta name="robots" content="noindex" />
+<meta property="og:title" content="أبو عرب | حوّل الدهون العنيدة لطاقة" />
+<meta property="og:description" content="مكملات غذائية مدعومة بالعلم. ديمو موقع من T Tecks." />
+<meta property="og:image" content="assets/carnitine-glow.jpg" />
+<link rel="icon" href="assets/logo.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --deep:#072a2f;
+    --teal:#0f444c;
+    --teal-2:#15565f;
+    --gold:#c9a45c;
+    --gold-lt:#e6cb8f;
+    --ember:#f08a3c;
+    --cream:#f3ebdd;
+    --muted:#9fb6b6;
+    --line:rgba(243,235,221,.12);
+    --r-md:18px; --r-lg:28px;
+    --ease:cubic-bezier(.2,0,0,1);
+    --ease-out:cubic-bezier(.23,1,.32,1);
+    --ease-drawer:cubic-bezier(.32,.72,0,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{background:var(--deep);color:var(--cream);font:400 17px/1.75 "IBM Plex Sans Arabic",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:8px}
+  .disp{font-family:Alexandria,sans-serif;font-weight:800;line-height:1.12;letter-spacing:0;text-wrap:balance}
+  .wrap{width:min(1220px,100% - 48px);margin-inline:auto}
+  .num{font-variant-numeric:tabular-nums}
+  .lat{font-family:Alexandria,sans-serif;direction:ltr;unicode-bidi:isolate}
+
+  .demo{background:var(--gold);color:#1d1708;font-size:13px;font-weight:600;text-align:center;padding:8px 16px;position:relative;z-index:60}
+  .demo a{text-decoration:underline;text-underline-offset:3px}
+
+  .nav{position:sticky;top:0;z-index:50;transition:background-color .3s var(--ease),transform .45s var(--ease-out)}
+  .nav.solid{background:rgba(7,42,47,.86);backdrop-filter:blur(12px)}
+  .nav.away{transform:translateY(-100%)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+  .brand{display:flex;align-items:center;gap:12px;font-family:Alexandria;font-weight:700}
+  .brand img{width:46px;height:46px;border-radius:50%;outline:1px solid rgba(201,164,92,.5)}
+  .nav ul{display:flex;gap:30px;list-style:none;font-weight:500;font-size:15px}
+  .nav ul a{opacity:.75;transition:opacity .2s}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:50px;padding:0 24px;border-radius:999px;font-weight:600;font-size:16px;transition:scale .15s var(--ease-out),background-color .2s,color .2s,box-shadow .2s}
+  .btn:active{scale:.96}
+  .btn-gold{background:var(--gold);color:#1d1708}
+  .btn-line{box-shadow:inset 0 0 0 1px rgba(243,235,221,.35)}
+  .btn svg{width:20px;height:20px}
+
+  /* hero */
+  .hero{position:relative;min-height:calc(100svh - 112px);display:grid;align-items:center;overflow:hidden;background:radial-gradient(80% 90% at 25% 55%,#165a63 0%,var(--teal) 38%,var(--deep) 100%)}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding:40px 0 60px;position:relative;z-index:2}
+  .hero h1{font-size:clamp(44px,6.6vw,96px)}
+  .hero h1 .w{display:inline-block}
+  .hero h1 .gold{color:var(--gold-lt)}
+  .hero .lede{font-size:clamp(17px,1.5vw,20px);color:#cfe0de;max-width:40ch;margin:22px 0 32px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .facts{display:flex;flex-wrap:wrap;gap:14px 40px;margin-top:40px}
+  .facts div{display:flex;flex-direction:column}
+  .facts b{font-family:Alexandria;font-weight:700;font-size:28px;line-height:1.2}
+  .facts small{color:var(--muted);font-size:14px}
+  .stage{position:relative;aspect-ratio:1080/1350;max-height:78svh;justify-self:center;perspective:1200px}
+  .stage .card3d{position:relative;width:100%;height:100%;transform-style:preserve-3d;will-change:transform}
+  .stage img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:radial-gradient(70% 62% at 50% 52%,#000 55%,transparent 100%);mask-image:radial-gradient(70% 62% at 50% 52%,#000 55%,transparent 100%)}
+  #embers{position:absolute;inset:-10% -10% 0;width:120%;height:110%;pointer-events:none;z-index:1;mix-blend-mode:screen}
+
+  /* key strip */
+  .keyline{height:18px;background:
+    repeating-linear-gradient(90deg,transparent 0 6px,var(--gold) 6px 8px,transparent 8px 14px),
+    linear-gradient(var(--gold),var(--gold)) top/100% 2px no-repeat,linear-gradient(var(--gold),var(--gold)) bottom/100% 2px no-repeat;opacity:.35}
+  .marquee{overflow:hidden;border-block:1px solid var(--line);padding:18px 0;background:var(--deep)}
+  .marquee .track{display:flex;gap:56px;width:max-content;font-family:Alexandria;font-weight:500;font-size:22px;color:var(--gold-lt);white-space:nowrap}
+  .marquee .track span{display:inline-flex;align-items:center;gap:56px}
+  .marquee .track span::after{content:"";width:8px;height:8px;border:1.5px solid var(--gold);transform:rotate(45deg)}
+
+  section{position:relative}
+  .head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;margin-bottom:44px}
+  .head h2{font-size:clamp(34px,4.6vw,64px);max-width:16ch}
+  .head p{color:var(--muted);max-width:44ch}
+
+  /* products */
+  .products{padding:120px 0 80px}
+  .pgrid{display:grid;grid-template-columns:1.25fr 1fr;gap:24px}
+  .prod{border-radius:var(--r-lg);overflow:hidden;background:linear-gradient(160deg,var(--teal-2),var(--teal) 55%,#0b363c);box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column}
+  .prod .ph{position:relative;aspect-ratio:4/3.2;overflow:hidden}
+  .prod .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+  .prod .bd{padding:28px 30px 30px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .prod h3{font-family:Alexandria;font-weight:700;font-size:30px;line-height:1.2}
+  .prod .sub{color:var(--gold-lt);font-weight:600}
+  .prod ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 10px}
+  .prod li{font-size:14px;padding:6px 14px;border-radius:999px;box-shadow:inset 0 0 0 1px rgba(201,164,92,.4);color:#e8dcc4}
+  .prod .row{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:auto;flex-wrap:wrap}
+  .prod .row span{color:var(--muted);font-size:15px}
+  .collagen .ph{display:grid;place-items:center;background:radial-gradient(60% 60% at 50% 50%,#1c6b74,var(--teal) 70%)}
+  .collagen .ph img{width:min(260px,60%);height:auto;aspect-ratio:1;border-radius:50%;outline:2px solid rgba(201,164,92,.55);outline-offset:10px;object-position:50% 50%;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+
+  /* horizontal habits */
+  .habits{padding:40px 0 0}
+  .hpin{height:100svh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+  .htrack{display:flex;gap:28px;padding-inline:max(24px,calc((100vw - 1220px)/2));width:max-content}
+  .panel{width:min(980px,82vw);height:min(560px,64svh);border-radius:var(--r-lg);overflow:hidden;display:grid;grid-template-columns:1fr 1fr;background:var(--teal);box-shadow:0 0 0 1px var(--line);flex:none}
+  .panel .tx{padding:44px 46px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+  .panel .n{font-family:Alexandria;font-weight:800;font-size:72px;line-height:1;color:var(--gold);opacity:.9}
+  .panel h3{font-family:Alexandria;font-weight:700;font-size:clamp(26px,2.6vw,38px);line-height:1.25}
+  .panel p{color:#c9dcd9}
+  .panel .im{overflow:hidden}
+  .panel .im img{width:100%;height:100%;object-fit:cover;scale:1.08}
+  .hhead{width:min(1220px,100% - 48px);margin:0 auto 36px}
+
+  /* winter */
+  .winter{margin:110px auto;width:min(1220px,100% - 48px);border-radius:var(--r-lg);overflow:hidden;position:relative;min-height:560px;display:flex;align-items:flex-end}
+  .winter img{position:absolute;inset:0;width:100%;height:118%;object-fit:cover;object-position:50% 35%}
+  .winter::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,42,47,.96) 12%,rgba(7,42,47,.35) 60%,rgba(7,42,47,.1))}
+  .winter .in{position:relative;z-index:1;padding:54px;max-width:640px}
+  .winter h2{font-size:clamp(32px,4vw,56px);margin-bottom:14px}
+  .winter p{color:#d3e2df;margin-bottom:26px}
+
+  /* faq */
+  .faq{padding:30px 0 110px}
+  .qa{border-top:1px solid var(--line)}
+  .qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 0;text-align:start;font-family:Alexandria;font-weight:500;font-size:clamp(19px,1.8vw,24px)}
+  .qa .pm{width:40px;height:40px;flex:none;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(201,164,92,.5);position:relative;transition:transform .35s var(--ease-out),background-color .2s}
+  .qa .pm::before,.qa .pm::after{content:"";position:absolute;inset:50% auto auto 50%;width:14px;height:1.5px;background:var(--gold);translate:-50% -50%}
+  .qa .pm::after{rotate:90deg;transition:rotate .35s var(--ease-out)}
+  .qa[open-state="1"] .pm{background:rgba(201,164,92,.12)}
+  .qa[open-state="1"] .pm::after{rotate:0deg}
+  .qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease-out)}
+  .qa[open-state="1"] .ans{grid-template-rows:1fr}
+  .qa .ans > div{overflow:hidden}
+  .qa .ans p{color:#c9dcd9;max-width:62ch;padding-bottom:26px}
+
+  /* stories */
+  .stories{padding:0 0 110px}
+  .srow{display:flex;gap:26px;flex-wrap:wrap}
+  .story{display:flex;align-items:center;gap:16px;padding:12px 22px 12px 12px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);transition:box-shadow .2s}
+  .story img{width:64px;height:64px;border-radius:50%;object-fit:cover;outline:2px solid var(--gold);outline-offset:3px}
+  .story b{display:block;font-family:Alexandria;font-weight:500}
+  .story small{color:var(--muted)}
+
+  footer{border-top:1px solid var(--line);padding:46px 0 64px;color:var(--muted);font-size:15px}
+  footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+
+  /* order drawer */
+  .scrim{position:fixed;inset:0;background:rgba(3,14,16,.6);backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .3s var(--ease);z-index:80}
+  .drawer{position:fixed;top:0;left:0;height:100%;width:min(460px,100%);background:#0c3a40;z-index:90;transform:translateX(-102%);transition:transform .5s var(--ease-drawer);display:flex;flex-direction:column;box-shadow:30px 0 80px rgba(0,0,0,.5)}
+  body.ordering .scrim{opacity:1;pointer-events:auto}
+  body.ordering .drawer{transform:none}
+  .drawer header{display:flex;justify-content:space-between;align-items:center;padding:22px 26px;border-bottom:1px solid var(--line)}
+  .drawer header h3{font-family:Alexandria;font-weight:700;font-size:21px}
+  .x{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:24px}
+  .drawer .body{padding:22px 26px;overflow:auto;flex:1;display:flex;flex-direction:column;gap:16px}
+  .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .opt{border-radius:16px;padding:14px;text-align:right;box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;gap:2px;transition:box-shadow .2s,background-color .2s}
+  .opt b{font-family:Alexandria;font-weight:500}
+  .opt small{color:var(--muted);font-size:13px}
+  .opt[aria-pressed="true"]{box-shadow:inset 0 0 0 2px var(--gold);background:rgba(201,164,92,.08)}
+  .f{display:flex;flex-direction:column;gap:6px}
+  .f span{font-size:14px;color:var(--muted);font-weight:500}
+  .f input,.f select{height:52px;border-radius:14px;border:0;background:var(--deep);box-shadow:inset 0 0 0 1px var(--line);color:var(--cream);padding:0 14px;font:500 16px "IBM Plex Sans Arabic";color-scheme:dark}
+  .f input:focus,.f select:focus{outline:none;box-shadow:inset 0 0 0 1px var(--gold)}
+  .qty{display:flex;align-items:center;gap:0;background:var(--deep);border-radius:14px;box-shadow:inset 0 0 0 1px var(--line);width:max-content}
+  .qty button{width:52px;height:52px;font-size:22px}
+  .qty output{min-width:46px;text-align:center;font-family:Alexandria;font-weight:700;font-size:20px}
+  .drawer footer{border:0;padding:18px 26px 26px;color:inherit}
+  .drawer footer .btn{width:100%;height:58px}
+  .note{font-size:13px;color:var(--muted);text-align:center;margin-top:10px}
+
+  .wa{position:fixed;left:22px;bottom:22px;z-index:70;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.6)}
+  .wa svg{width:30px;height:30px;fill:#fff}
+
+  .progress{position:fixed;left:0;right:0;top:0;height:2px;background:var(--gold);transform-origin:right;transform:scaleX(0);z-index:100;pointer-events:none}
+  .intro{position:fixed;inset:0;z-index:200;background:var(--deep);display:grid;place-items:center}
+  .intro.gone{display:none}
+  .intro svg{width:150px;height:150px}
+  .intro .ring{fill:none;stroke:var(--gold);stroke-width:1.5}
+  .intro .name{font-family:Alexandria;font-weight:300;font-size:20px;letter-spacing:.3em;color:var(--gold-lt);text-align:center;margin-top:18px;direction:ltr}
+  .js-motion .reveal{opacity:0}
+  .line-mask{overflow:hidden;padding-bottom:.08em}
+
+  @media (hover:hover) and (pointer:fine){
+    .nav ul a:hover{opacity:1}
+    .btn-gold:hover{background:var(--gold-lt)}
+    .btn-line:hover{box-shadow:inset 0 0 0 1px var(--cream)}
+    .story:hover{box-shadow:inset 0 0 0 1px rgba(201,164,92,.6)}
+  }
+  @media (max-width:900px){
+    .nav ul{display:none}
+    .hero .wrap{grid-template-columns:1fr;padding-top:10px}
+    .stage{order:-1;width:min(320px,68vw);max-height:none;margin-bottom:-20px}
+    .wa{width:52px;height:52px;left:14px;bottom:14px}
+    .hero{min-height:auto}
+    .pgrid{grid-template-columns:1fr}
+    .hpin{height:auto;overflow:visible}
+    .htrack{flex-direction:column;width:auto;padding-inline:24px}
+    .panel{width:100%;height:auto;grid-template-columns:1fr}
+    .panel .im{order:-1;aspect-ratio:4/3}
+    .panel .tx{padding:28px 26px 32px}
+    .winter .in{padding:32px 26px}
+  }
+</style>
+</head>
+<body>
+<div class="intro" aria-hidden="true"><div>
+  <svg viewBox="0 0 150 150"><circle class="ring" cx="75" cy="75" r="70"/><circle class="ring" cx="75" cy="75" r="60" stroke-dasharray="4 6"/><image href="assets/logo.jpg" x="20" y="20" width="110" height="110" clip-path="circle(55px at 55px 55px)"/></svg>
+  <div class="name">ABO ARAB</div>
+</div></div>
+<div class="progress" aria-hidden="true"></div>
+
+<div class="demo">ديمو مجاني من T Tecks لشركة أبو عرب. الصور والمعلومات من حسابكم على إنستغرام. <a href="https://wa.me/962795710051" target="_blank" rel="noopener">تواصل مع م. أسامة</a></div>
+
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/logo.jpg" alt="شعار أبو عرب" />أبو عرب</a>
+    <ul>
+      <li><a href="#products">المنتجات</a></li>
+      <li><a href="#habits">4 خطوات</a></li>
+      <li><a href="#faq">أسئلتكم</a></li>
+      <li><a href="#stories">تجارب</a></li>
+    </ul>
+    <button class="btn btn-gold" data-order>اطلب الآن</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1 class="disp" id="h1">حوّل الدهون العنيدة <span class="gold">لطاقة.</span></h1>
+      <p class="lede">مكملات غذائية أردنية مدعومة بالعلم. الإل-كارنتين بجرعة 1000 ملغ بكيس سائل جاهز، تشربه وتكمّل يومك بطاقة أعلى.</p>
+      <div class="cta">
+        <button class="btn btn-gold" data-order="carnitine">اطلب L-Carnitine</button>
+        <a class="btn btn-line" href="#products">شوف المنتجات</a>
+      </div>
+      <div class="facts">
+        <div><b class="num lat" data-count="100">100K</b><small>متابع على إنستغرام</small></div>
+        <div><b class="num lat" data-count="1000">1000mg</b><small>إل-كارنتين بكل كيس</small></div>
+        <div><b class="num lat" data-count="30">30</b><small>كيس سائل بالعلبة</small></div>
+        <div><b>معتمد</b><small>من مؤسسة الغذاء والدواء</small></div>
+      </div>
+    </div>
+    <div class="stage" id="stage">
+      <canvas id="embers" aria-hidden="true"></canvas>
+      <div class="card3d" id="card3d"><img src="assets/carnitine-hero.jpg" alt="علبة Monodoze L-Carnitine من أبو عرب" /></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div class="track"><span>تعزيز الأيض</span><span>طاقة أفضل</span><span>مفاصل أقوى</span><span>توصيل سريع</span><span>مدعومة بالعلم</span><span>تعزيز الأيض</span><span>طاقة أفضل</span><span>مفاصل أقوى</span><span>توصيل سريع</span><span>مدعومة بالعلم</span></div></div>
+
+<section class="products" id="products">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="disp split">منتجين، وكل واحد إله شغلة.</h2>
+      <p class="reveal">بنركز على قليل وبنعمله صح. السعر والعروض بتوصلك على الخاص أو واتساب، والتوصيل سريع.</p>
+    </div>
+    <div class="pgrid">
+      <article class="prod reveal">
+        <div class="ph"><img src="assets/carnitine-glow.jpg" alt="علبة الإل-كارنتين مع رسم لجسم يتحول لطاقة" loading="lazy" /></div>
+        <div class="bd">
+          <span class="sub lat">Monodoze L-Carnitine</span>
+          <h3>الإل-كارنتين السائل</h3>
+          <p>مكمّل غذائي بساعد جسمك يحوّل الدهون العنيدة لطاقة. مع أكل متوازن وحركة يومية، بتفرق.</p>
+          <ul><li class="lat">1000mg</li><li>30 كيس × 10 مل</li><li>شراب سائل جاهز</li></ul>
+          <div class="row"><span>السعر عبر الخاص</span><button class="btn btn-gold" data-order="carnitine">اطلبه</button></div>
+        </div>
+      </article>
+      <article class="prod collagen reveal">
+        <div class="ph"><img src="assets/collagen.jpg" alt="علبة Collagen Joint من أبو عرب" loading="lazy" /></div>
+        <div class="bd">
+          <span class="sub lat">Collagen Joint</span>
+          <h3>كولاجين المفاصل</h3>
+          <p>لمفاصل أقوى وحركة أريح، من نفس الخط اللي بتعرفه من أبو عرب.</p>
+          <ul><li>للمفاصل</li><li>توصيل سريع</li></ul>
+          <div class="row"><span>السعر عبر الخاص</span><button class="btn btn-gold" data-order="collagen">اطلبه</button></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="habits" id="habits">
+  <div class="hhead head"><h2 class="disp split">4 شغلات لنزول وزن صحي وآمن.</h2><p class="reveal">نفس النصايح اللي بنشاركها كل أسبوع على حسابنا، بمكان واحد.</p></div>
+  <div class="hpin">
+    <div class="htrack" id="htrack">
+      <div class="panel"><div class="tx"><span class="n lat">01</span><h3>30 دقيقة حركة و2 لتر مي.</h3><p>مش لازم جيم. مشي نص ساعة خلال اليوم ومي كفاية، وجسمك بيرد عليك.</p></div><div class="im"><img src="assets/water-move.jpg" alt="قنينة مي 2 لتر وساعة رياضية وحذاء" loading="lazy" /></div></div>
+      <div class="panel"><div class="tx"><span class="n lat">02</span><h3>قلّل الكمية، بس كُل صح.</h3><p>تقليل الأكل لحاله ما بكفي. صحن فيه بروتين وخضار وحبوب كاملة بيعطيك شبع أطول.</p></div><div class="im"><img src="assets/plate.jpg" alt="صحن دجاج وكينوا وخضار" loading="lazy" /></div></div>
+      <div class="panel"><div class="tx"><span class="n lat">03</span><h3>خفّف الدخان ومشروبات الطاقة.</h3><p>عادات بتسرق طاقتك وبتخرب الدايت من غير ما تحس.</p></div><div class="im"><img src="assets/habits.jpg" alt="علب مشروبات طاقة وسيجارة" loading="lazy" /></div></div>
+      <div class="panel"><div class="tx"><span class="n lat">04</span><h3>والإل-كارنتين يكمّل الشغل.</h3><p>بساعد الجسم يستعمل الدهون كوقود، فبتحس بطاقة أعلى بيومك.</p><button class="btn btn-gold" data-order="carnitine" style="align-self:flex-start">اطلب الآن</button></div><div class="im"><img src="assets/carnitine-hero.jpg" alt="علبة الإل-كارنتين" loading="lazy" /></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="winter" id="winter">
+  <img src="assets/winter.jpg" alt="عيلة قاعدة جنب الصوبة بالشتا" loading="lazy" />
+  <div class="in">
+    <h2 class="disp split">قعدة الشتا حلوة، بس الوزن بيزيد.</h2>
+    <p>اللمة والأكل الثقيل والحركة القليلة. خلّي الإل-كارنتين جزء من روتين الشتا، وخلّي قعدتك على حالها.</p>
+    <button class="btn btn-gold" data-order="carnitine">جهّز علبة الشتا</button>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="head"><h2 class="disp split">أسئلة بتوصلنا كل يوم.</h2></div>
+    <div class="qa"><button aria-expanded="false"><span>المنتج آمن؟</span><i class="pm"></i></button><div class="ans"><div><p>منتجاتنا معتمدة من مؤسسة الغذاء والدواء. وإذا عندك حالة صحية أو بتاخذ أدوية، استشير طبيبك قبل أي مكمّل غذائي.</p></div></div></div>
+    <div class="qa"><button aria-expanded="false"><span>كيف بستعمل الإل-كارنتين؟</span><i class="pm"></i></button><div class="ans"><div><p>كل علبة فيها 30 كيس سائل جاهز للشرب، كل كيس 10 مل. طريقة الاستعمال مكتوبة على العلبة، ولو عندك سؤال احكينا على الخاص.</p></div></div></div>
+    <div class="qa"><button aria-expanded="false"><span>بنزل وزني إذا قللت الأكل بس؟</span><i class="pm"></i></button><div class="ans"><div><p>تقليل الكميات بساعد، بس ما بكفي لحاله. الأكل المتوازن والحركة والمي هم الأساس، والمكمّل بيكمّلهم.</p></div></div></div>
+    <div class="qa"><button aria-expanded="false"><span>كيف بطلب ووين بتوصلوا؟</span><i class="pm"></i></button><div class="ans"><div><p>اضغط "اطلب الآن"، اختار المنتج والكمية ومدينتك، وبتوصلنا رسالتك على واتساب. التوصيل سريع.</p></div></div></div>
+  </div>
+</section>
+
+<section class="stories" id="stories">
+  <div class="wrap">
+    <div class="head"><h2 class="disp split">ناس جرّبت وحكت.</h2><p class="reveal">تجاربهم كاملة موجودة بالهايلايت على حسابنا.</p></div>
+    <div class="srow">
+      <a class="story reveal" href="https://www.instagram.com/abuarabjo/" target="_blank" rel="noopener"><img src="assets/sara.jpg" alt="" loading="lazy" /><span><b>Sara</b><small>شوف تجربتها</small></span></a>
+      <a class="story reveal" href="https://www.instagram.com/abuarabjo/" target="_blank" rel="noopener"><img src="assets/lorans.jpg" alt="" loading="lazy" /><span><b>Lorans</b><small>شوف تجربته</small></span></a>
+      <a class="story reveal" href="https://www.instagram.com/abuarabjo/" target="_blank" rel="noopener"><img src="assets/ramadan.jpg" alt="" loading="lazy" /><span><b>تحدي رمضان</b><small>30 يوم</small></span></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="brand"><img src="assets/logo.jpg" alt="" />شركة أبو عرب</span>
+    <a href="https://wa.me/962796395562" target="_blank" rel="noopener" class="lat num">+962 79 639 5562</a>
+    <span>ديمو من تصميم وتنفيذ T Tecks</span>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/962796395562" target="_blank" rel="noopener" aria-label="راسل أبو عرب على واتساب">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.4-1.5-5.2 0-5.4 4.4-9.8 9.8-9.8 2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.3-1.7c1.7.9 3.7 1.4 5.7 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3z"/></svg>
+</a>
+
+<div class="scrim" data-close></div>
+<aside class="drawer" aria-label="اطلب" aria-hidden="true">
+  <header><h3>اطلب من أبو عرب</h3><button class="x" data-close aria-label="إغلاق">&times;</button></header>
+  <div class="body" data-lenis-prevent>
+    <div class="opts" role="group" aria-label="المنتج">
+      <button class="opt" data-p="carnitine" aria-pressed="true"><b class="lat">L-Carnitine</b><small>30 كيس، 1000mg</small></button>
+      <button class="opt" data-p="collagen" aria-pressed="false"><b class="lat">Collagen Joint</b><small>للمفاصل</small></button>
+    </div>
+    <div class="f"><span>الكمية</span><div class="qty"><button type="button" id="qMinus" aria-label="أقل">−</button><output id="qVal" class="num">1</output><button type="button" id="qPlus" aria-label="أكثر">+</button></div></div>
+    <label class="f"><span>الاسم</span><input id="oName" autocomplete="name" placeholder="اسمك" /></label>
+    <label class="f"><span>المدينة</span>
+      <select id="oCity"><option>عمّان</option><option>الزرقاء</option><option>إربد</option><option>السلط</option><option>مادبا</option><option>العقبة</option><option>الكرك</option><option>جرش</option><option>عجلون</option><option>المفرق</option><option>معان</option><option>الطفيلة</option></select>
+    </label>
+    <label class="f"><span>المنطقة أو العنوان</span><input id="oArea" placeholder="مثلاً: خلدا، شارع وصفي التل" /></label>
+  </div>
+  <footer>
+    <button class="btn btn-gold" id="oSend">أرسل الطلب على واتساب</button>
+    <p class="note">بيفتح واتساب ورسالتك جاهزة. ما في دفع هلأ.</p>
+  </footer>
+</aside>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+const WA = '962796395562';
+const NAMES = {carnitine:'L-Carnitine (Monodoze, 30 كيس)', collagen:'Collagen Joint'};
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const R = calm.matches;
+
+/* order drawer */
+let product = 'carnitine', qty = 1;
+const qVal = document.getElementById('qVal');
+function pick(p){ product = p; document.querySelectorAll('.opt').forEach(o=>o.setAttribute('aria-pressed', o.dataset.p===p)); }
+function openOrder(p){
+  if (p) pick(p);
+  document.body.classList.add('ordering');
+  document.querySelector('.drawer').setAttribute('aria-hidden','false');
+  window.__lenis && __lenis.stop();
+  window.gsap && gsap.fromTo('.drawer .body > *, .drawer footer',{y:14,opacity:0},{y:0,opacity:1,duration:.4,stagger:.04,ease:'power2.out',delay:.12,overwrite:true});
+  setTimeout(()=>document.querySelector('.opt[aria-pressed="true"]').focus(),320);
+}
+function closeOrder(){ document.body.classList.remove('ordering'); document.querySelector('.drawer').setAttribute('aria-hidden','true'); window.__lenis && __lenis.start(); }
+document.addEventListener('click',e=>{
+  const o = e.target.closest('[data-order]'); if (o){ openOrder(o.dataset.order); return; }
+  if (e.target.closest('[data-close]')) closeOrder();
+  const op = e.target.closest('.opt'); if (op) pick(op.dataset.p);
+});
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeOrder(); });
+const bump = d => { qty = Math.min(20, Math.max(1, qty + d)); qVal.textContent = qty; window.gsap && !R && gsap.fromTo(qVal,{y:d>0?8:-8,opacity:.3},{y:0,opacity:1,duration:.25,ease:'power2.out'}); };
+document.getElementById('qPlus').onclick = () => bump(1);
+document.getElementById('qMinus').onclick = () => bump(-1);
+document.getElementById('oSend').addEventListener('click',()=>{
+  const lines = [
+    'مرحبا أبو عرب، بدي أطلب:',
+    `المنتج: ${NAMES[product]}`,
+    `الكمية: ${qty}`,
+    oName.value && `الاسم: ${oName.value}`,
+    `المدينة: ${oCity.value}`,
+    oArea.value && `العنوان: ${oArea.value}`,
+  ].filter(Boolean).join('\n');
+  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(lines)}`,'_blank','noopener');
+});
+
+/* faq */
+document.querySelectorAll('.qa button').forEach(b=>b.addEventListener('click',()=>{
+  const qa = b.parentElement, open = qa.getAttribute('open-state') !== '1';
+  qa.setAttribute('open-state', open ? '1' : '0'); b.setAttribute('aria-expanded', open);
+}));
+
+/* nav */
+const nav = document.getElementById('nav'); let lastY = 0;
+addEventListener('scroll',()=>{ const y = scrollY; nav.classList.toggle('solid', y > 40);
+  nav.classList.toggle('away', y > 500 && y > lastY + 2 && !document.body.classList.contains('ordering'));
+  if (y < lastY - 2) nav.classList.remove('away'); lastY = y; },{passive:true});
+
+/* motion */
+gsap.registerPlugin(ScrollTrigger, SplitText);
+const intro = document.querySelector('.intro');
+if (sessionStorage.getItem('abuarab-intro')) intro.classList.add('gone');
+const mm = gsap.matchMedia();
+
+mm.add('all', ()=>{
+  document.documentElement.classList.add('js-motion');
+  const lenis = R ? null : new Lenis({lerp:.09, wheelMultiplier:.9});
+  window.__lenis = lenis;
+  const raf = t => lenis && lenis.raf(t*1000);
+  if (lenis) { lenis.on('scroll', ScrollTrigger.update); gsap.ticker.add(raf); gsap.ticker.lagSmoothing(0); }
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+    const t = document.querySelector(a.getAttribute('href')); if(!t || !lenis) return;
+    e.preventDefault(); lenis.scrollTo(t,{offset:-10,duration:1.4});
+  }));
+  gsap.to('.progress',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
+
+  /* Arabic must stay joined: split by words, never by letters */
+  const h1 = new SplitText('#h1',{type:'words',wordsClass:'w'});
+  const tl = gsap.timeline({defaults:{ease:'power4.out'}});
+  if (!intro.classList.contains('gone')) {
+    sessionStorage.setItem('abuarab-intro','1');
+    lenis && lenis.stop();
+    const rings = intro.querySelectorAll('.ring');
+    rings.forEach(r=>{ const L = r.getTotalLength(); gsap.set(r,{strokeDasharray:r.getAttribute('stroke-dasharray')?undefined:L, strokeDashoffset:L}); });
+    tl.to(rings,{strokeDashoffset:0,duration:1.1,ease:'power2.inOut',stagger:.15})
+      .from(intro.querySelector('image'),{opacity:0,scale:.85,transformOrigin:'50% 50%',duration:.7,ease:'power3.out'},.35)
+      .from(intro.querySelector('.name'),{opacity:0,letterSpacing:'.8em',duration:.9,ease:'power3.out'},.5)
+      .to(intro.querySelector('div'),{opacity:0,scale:1.08,duration:.4,ease:'power2.in'},'+=.25')
+      .to(intro,{clipPath:'circle(0% at 50% 50%)',duration:.9,ease:'power4.inOut',onComplete:()=>{intro.classList.add('gone'); lenis && lenis.start();}},'-=.1')
+      .addLabel('hero','-=.6');
+  } else tl.addLabel('hero',0);
+  tl.from('#card3d',{scale:R?1:.86,rotateY:R?0:-18,opacity:0,filter:'blur(10px)',duration:1.5,ease:'power3.out'},'hero')
+    .from(h1.words,{yPercent:R?0:60,opacity:0,filter:'blur(8px)',duration:1,stagger:.09},'hero+=.15')
+    .from('.hero .lede',{y:R?0:18,opacity:0,duration:.8},'hero+=.55')
+    .from('.hero .cta > *',{y:R?0:16,opacity:0,duration:.6,stagger:.08},'hero+=.7')
+    .from('.facts div',{y:R?0:14,opacity:0,duration:.6,stagger:.08},'hero+=.85')
+    .from('.nav .wrap > *',{y:R?0:-14,opacity:0,duration:.6,stagger:.08},'hero+=.3');
+  document.querySelectorAll('[data-count]').forEach(b=>{
+    const end = +b.dataset.count, suffix = b.textContent.replace(/^[\d.]+/,''), o = {v:0};
+    tl.to(o,{v:end,duration:1.6,ease:'power2.out',onUpdate:()=>b.textContent=Math.round(o.v)+suffix},'hero+=.9');
+  });
+  if (!R) gsap.to('#card3d',{yPercent:-6,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+
+  /* marquee: drifts on its own, speeds up with scroll velocity */
+  const track = document.querySelector('.marquee .track');
+  const loop = gsap.to(track,{xPercent:50,ease:'none',duration:R?60:28,repeat:-1});
+  if (!R) ScrollTrigger.create({onUpdate:self=>{ const v = Math.min(4, 1 + Math.abs(self.getVelocity())/600); gsap.to(loop,{timeScale:v*(self.direction>0?1:-1),duration:.3,overwrite:true}); gsap.to(loop,{timeScale:1,duration:1.2,delay:.3}); }});
+
+  /* headings rise line by line, by words inside */
+  document.querySelectorAll('.split').forEach(h=>{
+    const s = new SplitText(h,{type:'lines',linesClass:'line-mask',mask:'lines'});
+    gsap.from(s.lines,{yPercent:R?0:105,opacity:R?0:1,duration:1,stagger:.1,ease:'power4.out',scrollTrigger:{trigger:h,start:'top 86%',once:true}});
+  });
+  ScrollTrigger.batch('.reveal',{start:'top 90%',once:true,onEnter:els=>gsap.to(els,{opacity:1,y:0,startAt:{y:R?0:30},stagger:.08,duration:.8,ease:'power3.out'})});
+  document.querySelectorAll('.prod .ph img').forEach(img=>{
+    gsap.fromTo(img.closest('.ph'),{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0% 0 0 0)',duration:1.1,ease:'power4.out',scrollTrigger:{trigger:img,start:'top 88%',once:true}});
+    if(!R) gsap.fromTo(img,{scale:1.25},{scale:1,duration:1.4,ease:'power3.out',scrollTrigger:{trigger:img,start:'top 88%',once:true}});
+  });
+
+  if (!R) gsap.fromTo('.winter img',{yPercent:-12},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.winter',start:'top bottom',end:'bottom top',scrub:true}});
+
+  return ()=>{ gsap.ticker.remove(raf); lenis && lenis.destroy(); window.__lenis = null; h1.revert(); };
+});
+
+/* horizontal habits: desktop only. RTL, so the track travels to the right */
+mm.add('(min-width: 901px)', ()=>{
+  const track = document.getElementById('htrack');
+  const dist = () => track.scrollWidth - innerWidth;
+  const tw = gsap.to(track,{x:()=>dist(),ease:'none',scrollTrigger:{trigger:'.hpin',start:'top top',end:()=>'+='+dist(),pin:true,scrub:.6,invalidateOnRefresh:true,anticipatePin:1}});
+  gsap.utils.toArray('.panel').forEach(p=>{
+    gsap.fromTo(p.querySelector('.im img'),{xPercent:R?0:-8},{xPercent:R?0:8,ease:'none',scrollTrigger:{trigger:p,containerAnimation:tw,start:'right left',end:'left right',scrub:true}});
+    gsap.from(p.querySelectorAll('.tx > *'),{y:R?0:24,opacity:0,stagger:.07,duration:.6,ease:'power3.out',scrollTrigger:{trigger:p,containerAnimation:tw,start:'right 20%',once:true}});
+  });
+  window.__habits = tw;
+});
+
+/* signature: the box follows the pointer, embers rise from it */
+mm.add('(hover: hover) and (pointer: fine)', ()=>{
+  const stage = document.getElementById('stage'), card = document.getElementById('card3d');
+  const rx = gsap.quickTo(card,'rotationX',{duration:.6,ease:'power3.out'}), ry = gsap.quickTo(card,'rotationY',{duration:.6,ease:'power3.out'});
+  const move = e => { const r = stage.getBoundingClientRect(); ry(((e.clientX-r.left)/r.width-.5)*(R?6:16)); rx(-((e.clientY-r.top)/r.height-.5)*(R?4:12)); };
+  const reset = () => { rx(0); ry(0); };
+  document.querySelector('.hero').addEventListener('pointermove',move); document.querySelector('.hero').addEventListener('pointerleave',reset);
+  const off = [];
+  document.querySelectorAll('.btn-gold:not(#oSend), .wa').forEach(b=>{
+    const xTo = gsap.quickTo(b,'x',{duration:.4,ease:'power3.out'}), yTo = gsap.quickTo(b,'y',{duration:.4,ease:'power3.out'});
+    const mv = e => { const r = b.getBoundingClientRect(); xTo((e.clientX-r.left-r.width/2)*.25); yTo((e.clientY-r.top-r.height/2)*.35); };
+    const lv = () => gsap.to(b,{x:0,y:0,duration:.7,ease:'elastic.out(1,.45)',overwrite:'auto'});
+    b.addEventListener('pointermove',mv); b.addEventListener('pointerleave',lv); off.push(()=>{b.removeEventListener('pointermove',mv);b.removeEventListener('pointerleave',lv);});
+  });
+  return ()=>off.forEach(f=>f());
+});
+
+(function embers(){
+  const cv = document.getElementById('embers'), cx = cv.getContext('2d');
+  let W, H, parts = [], vis = true;
+  const dpr = Math.min(2, devicePixelRatio || 1);
+  const size = () => { W = cv.clientWidth; H = cv.clientHeight; cv.width = W*dpr; cv.height = H*dpr; cx.setTransform(dpr,0,0,dpr,0,0); };
+  size(); addEventListener('resize', size);
+  new IntersectionObserver(([e]) => vis = e.isIntersecting).observe(cv);
+  const N = R ? 18 : 70;
+  const spawn = (p = {}) => Object.assign(p, { x: W*(.3 + Math.random()*.4), y: H*(.55 + Math.random()*.25), r: .6 + Math.random()*2.2, vy: -(.25 + Math.random()*.8), vx: (Math.random()-.5)*.35, life: 0, max: 160 + Math.random()*220, hue: Math.random() < .6 ? '240,138,60' : '230,203,143' });
+  for (let i = 0; i < N; i++) { const p = spawn(); p.life = Math.random()*p.max; parts.push(p); }
+  (function tick(){
+    requestAnimationFrame(tick);
+    if (!vis) return;
+    cx.clearRect(0,0,W,H);
+    for (const p of parts) {
+      p.life++; p.x += p.vx + Math.sin(p.life/30)*.15; p.y += p.vy * (R ? .4 : 1);
+      const k = p.life / p.max, a = k < .15 ? k/.15 : 1 - (k-.15)/.85;
+      if (k >= 1) { spawn(p); continue; }
+      cx.beginPath(); cx.fillStyle = `rgba(${p.hue},${(a*.9).toFixed(3)})`;
+      cx.shadowColor = `rgba(${p.hue},.9)`; cx.shadowBlur = 8;
+      cx.arc(p.x, p.y, p.r, 0, Math.PI*2); cx.fill();
+    }
+  })();
+})();
+</script>
+</body>
+</html>
